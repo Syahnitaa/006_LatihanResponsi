@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/DAO/UserDAO.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/latihanresponsipbo/Main.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/Controller/LoginController.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/View/SopirView.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/DAO/SopirDAO.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/Controller/KendaraanController.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/Config/DatabaseConnection.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/Model/User.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/Model/Sopir.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/View/LoginView.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/View/KendaraanView.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/Model/Kendaraan.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/DAO/KendaraanDAO.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/Controller/SopirController.java</file>
+            <file>file:/D:/smt4/PrakPBO/LatihanResponsiPBO/src/View/MenuView.java</file>
+        </group>
+    </open-files>
+</project-private>
